@@ -87,7 +87,7 @@ class Content extends React.Component {
 
                 <div id="image-wrapper" className="elem-10 clickable-item" onClick={this.handleTenthClick}>
                     <Image
-                        src={imgVisible ? "/images/photo_rinok.jpg" : null}
+                        src={imgVisible ? `${process.env.PUBLIC_URL}/images/photo_rinok.jpg` : null}
                         alt="Площа Ринок у Львові"
                         href="https://city-adm.lviv.ua/"
                         width={imgWidth}
